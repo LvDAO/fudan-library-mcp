@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/LvDAO/fudan-library-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/LvDAO/fudan-library-mcp/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/LvDAO/fudan-library-mcp)](https://github.com/LvDAO/fudan-library-mcp/releases)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 让 Agent 直接检索复旦图书馆，结合真实摘要与全文索引筛选文献。
 
