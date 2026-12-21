@@ -23,8 +23,8 @@ def main():
         metadata = BytesParser().parsebytes(archive.read(metadata_path))
         if metadata["Name"] != project["name"] or metadata["Version"] != version:
             raise ValueError("Wheel metadata does not match project")
-        if metadata["License-Expression"] != "MIT":
-            raise ValueError("Wheel license metadata is missing")
+        if metadata["License-Expression"] != project["license"]:
+            raise ValueError("Wheel license metadata does not match project")
         if "fudan_library_mcp/server.py" not in names:
             raise ValueError("Wheel does not contain server")
         if not any(n.endswith("/licenses/LICENSE") for n in names):
